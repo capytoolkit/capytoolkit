@@ -240,12 +240,12 @@
 
 ## Recent posts
 
+- [Why Passport and Visa Photo Apps Reject Your File](https://capytoolkit.com/blog/guides/why-passport-and-visa-photo-apps-reject-your-file/) - The automated checks a portal runs before it ever looks at your photo, and how to measure them yourself in a browser tab.
 - [Prepare a USCIS Filing Packet as Clean PDFs Without Uploading a Single Page](https://capytoolkit.com/blog/guides/prepare-uscis-filing-packet-as-clean-pdfs-uploading-a-single-page/) - Assemble a USCIS filing packet with current form editions, clean scans, ordered merges, and portal-ready file sizes, all without uploading a page.
 - [After IndexNow: 6 Launch Channels Indie Founders Skip, and How to Hit Them in a Weekend](https://capytoolkit.com/blog/guides/after-indexnow-6-launch-channels-indie-founders-skip-weekend/) - Six distribution channels solo founders skip, with weekend time budgets for each.
 - [Debugging API Responses Locally in the Browser: A JSON Formatter Workflow That Never Sends Your Payload](https://capytoolkit.com/blog/developer-tools/debugging-api-responses-locally-browser-json-formatter-workflow/) - A three-minute local debugging routine for API responses: format, validate, locate the broken line, browse large payloads as a tree, and minify.
 - [Running an LLM in Your Browser: Verifying WebGPU, Model Hashes, and Local Inference Without a Server](https://capytoolkit.com/blog/developer-tools/running-llm-browser-verifying-webgpu-model-hashes-local-inference/) - Verify a local browser LLM before you trust it: check WebGPU support, hash the model file, and audit what your browser leaks while it runs.
 - [Post-Quantum TLS in 2026: What a Certificate Inspector Can and Cannot Tell You Yet](https://capytoolkit.com/blog/security-privacy/post-quantum-tls-certificate-inspector-can-and-cannot-tell-you/) - Half the web negotiates post-quantum handshakes while certificates stay classical. Run a five-minute local audit to see where your domains stand.
-- [Where Your Text Goes When You Check It for AI: Six Detectors Compared](https://capytoolkit.com/blog/security-privacy/where-your-text-goes-when-you-check-it-for-ai-six-detectors-compared/) - Six AI detectors compared on signup, free caps, price, and where your text is actually processed, plus how to read a 99% accuracy claim.
 
 ---
 
