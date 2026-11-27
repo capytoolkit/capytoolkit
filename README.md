@@ -64,8 +64,6 @@
 <tr><td><a href="https://capytoolkit.com/tools/hardware/input-lag/">Mouse Polling Rate & Input Lag Tester</a></td><td>Browser input latency and mouse polling rate via PointerEvent API</td><td>2026-04-24</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/hardware/webcam-test/">Webcam Lighting & Framing Analyzer</a></td><td>Lighting balance, face framing, and resolution diagnostics</td><td>2026-04-22</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/hardware/monitor-test/">Dead Pixel & Flicker Test Suite</a></td><td>Backlight bleed, motion ghosting, and color banding checks, fullscreen test modes</td><td>2026-04-21</td></tr>
-<tr><td>Live Signal Debugger <em>(coming)</em></td><td>Real-time USB/Serial/Bluetooth signals from Arduino, sensors, MIDI controllers</td><td>2026-11*</td></tr>
-<tr><td>WebUSB Hardware Flasher <em>(coming)</em></td><td>Flash firmware to ESP32, Arduino, and Raspberry Pi Pico in-browser</td><td>2026-11*</td></tr>
 </tbody>
 </table>
 
@@ -90,9 +88,6 @@
 <tr><td><a href="https://capytoolkit.com/tools/developer/base64/">Base64 Text & File Encoder/Decoder</a></td><td>Converts between raw data and Base64 entirely client-side, nothing uploaded</td><td>2026-05-06</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/developer/cron-parser/">Cron Expression Parser & Next-Run Preview</a></td><td>Translate cron syntax into plain English, see upcoming run times at a glance</td><td>2026-04-25</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/developer/jwt-decoder/">JWT Decoder & Claims Inspector</a></td><td>Decode header and payload, check expiry and claims</td><td>2026-04-24</td></tr>
-<tr><td>Text / Code Diff Viewer <em>(coming)</em></td><td>Side-by-side and unified diff with line-level highlighting</td><td>2026-10*</td></tr>
-<tr><td>Binary Package Differ <em>(coming)</em></td><td>Diff two ZIP archives or build artifacts: file tree, size delta, byte-level changes</td><td>2026-10*</td></tr>
-<tr><td>WASM Binary Inspector <em>(coming)</em></td><td>Decompile WebAssembly to WAT, memory map, exports and imports</td><td>2026-10*</td></tr>
 </tbody>
 </table>
 
@@ -116,9 +111,6 @@
 <tr><td><a href="https://capytoolkit.com/tools/security/browser-fingerprint/">Browser Fingerprint & Privacy Leak Inspector</a></td><td>Canvas hash, WebGL renderer, audio fingerprint, fonts, and 30+ leak signals</td><td>2026-05-04</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/security/exif-scrubber/">EXIF & Image Metadata Scrubber</a></td><td>Strip GPS coordinates, timestamps, and device data from images</td><td>2026-04-23</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/security/hash-verifier/">File Hash Verifier</a></td><td>SHA-256, SHA-512, SHA-1, and MD5 checksums compared against a published hash</td><td>2026-04-23</td></tr>
-<tr><td>Quantum-Safe Encryptor <em>(coming)</em></td><td>Post-quantum encryption and decryption via Kyber/Dilithium WASM</td><td>2026-10*</td></tr>
-<tr><td>Build Integrity Verifier <em>(coming)</em></td><td>SHA-256 and BLAKE3 artifact comparison with functional content diff</td><td>2026-10*</td></tr>
-<tr><td>Local Secret Scanner <em>(coming)</em></td><td>Scan code, configs, and ZIP archives for API keys, tokens, and credentials</td><td>2026-10*</td></tr>
 </tbody>
 </table>
 
@@ -172,8 +164,6 @@
 <tr><td><a href="https://capytoolkit.com/tools/text/offline-private-ai-text-detector/">Offline & Private AI Text Detector</a></td><td>Score how AI-generated your writing reads, fully offline and private in your browser, with no signup and no paywall.</td><td>2026-08-17</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/text/case-converter/">Text Case Format Converter</a></td><td>camelCase, snake_case, SCREAMING_SNAKE, kebab-case, Title Case, PascalCase</td><td>2026-05-07</td></tr>
 <tr><td><a href="https://capytoolkit.com/tools/text/readability-score/">Flesch-Kincaid & SMOG Readability Scorer</a></td><td>Sentence-level highlights show exactly which lines drag your grade level down</td><td>2026-04-27</td></tr>
-<tr><td>Reading Time Calculator <em>(coming)</em></td><td>Reading time estimate at adjustable WPM targets</td><td>2026-10*</td></tr>
-<tr><td>Markdown Preview <em>(coming)</em></td><td>Live-render Markdown with clean typeset output and copy-as-HTML export</td><td>2026-10*</td></tr>
 </tbody>
 </table>
 
@@ -233,8 +223,6 @@
 <tr><td><a href="https://capytoolkit.com/tools/personal/passport-photo/">Passport & Visa Photo Cropper</a></td><td>Crop a passport or visa photo to official millimetre size and eye-line on this device. Nothing uploaded.</td><td>2026-09-08</td></tr>
 </tbody>
 </table>
-
-<sub>* Planned release</sub>
 
 ---
 
